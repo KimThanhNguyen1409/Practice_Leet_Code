@@ -43,6 +43,7 @@
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0383-ransom-note/) | Easy |
 | [1189-maximum-number-of-balloons](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1189-maximum-number-of-balloons/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1370-increasing-decreasing-string](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1370-increasing-decreasing-string/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -79,6 +80,7 @@
 | [0949-largest-time-for-given-digits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1381-design-a-stack-with-increment-operation](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1381-design-a-stack-with-increment-operation/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1431-kids-with-the-greatest-number-of-candies/) | Easy |
@@ -108,6 +110,7 @@
 | [0389-find-the-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [0539-minimum-time-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0539-minimum-time-difference/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2126-destroying-asteroids](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2126-destroying-asteroids/) | Medium |
@@ -237,6 +240,7 @@
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0389-find-the-difference/) | Easy |
 | [0693-binary-number-with-alternating-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
+| [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Bracket Sequences
