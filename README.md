@@ -87,6 +87,7 @@
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1662-check-if-two-string-arrays-are-equivalent/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2126-destroying-asteroids](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2126-destroying-asteroids/) | Medium |
@@ -143,10 +144,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0949-largest-time-for-given-digits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0949-largest-time-for-given-digits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 ## Binary Search
@@ -206,6 +209,7 @@
 | [1486-xor-operation-in-an-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2409-count-days-spent-together](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2409-count-days-spent-together/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -243,6 +247,7 @@
 | [0693-binary-number-with-alternating-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0693-binary-number-with-alternating-bits/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Bracket Sequences
@@ -338,6 +343,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
+| [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
 | ------- | ------- |
