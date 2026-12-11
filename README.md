@@ -249,6 +249,7 @@
 | [1486-xor-operation-in-an-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
+| [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3226-number-of-bit-changes-to-make-two-integers-equal/) | Easy |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
