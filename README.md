@@ -152,6 +152,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
+| [3827-count-monobit-integers](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3827-count-monobit-integers/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -251,6 +252,7 @@
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3226-number-of-bit-changes-to-make-two-integers-equal/) | Easy |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3702-longest-subsequence-with-non-zero-bitwise-xor/) | Medium |
+| [3827-count-monobit-integers](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/3827-count-monobit-integers/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
