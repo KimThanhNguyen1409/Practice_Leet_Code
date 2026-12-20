@@ -75,6 +75,7 @@
 | [0496-next-greater-element-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0500-keyboard-row](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0500-keyboard-row/) | Easy |
 | [0539-minimum-time-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0539-minimum-time-difference/) | Medium |
+| [0566-reshape-the-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0735-asteroid-collision/) | Medium |
@@ -125,6 +126,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0495-teemo-attacking](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0495-teemo-attacking/) | Easy |
+| [0566-reshape-the-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0735-asteroid-collision](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0735-asteroid-collision/) | Medium |
 ## Monotonic Stack
@@ -243,6 +245,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0200-number-of-islands/) | Medium |
+| [0566-reshape-the-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
