@@ -78,6 +78,7 @@
 | [0539-minimum-time-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0539-minimum-time-difference/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0575-distribute-candies](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0575-distribute-candies/) | Easy |
+| [0598-range-addition-ii](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0598-range-addition-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0704-binary-search/) | Easy |
 | [0735-asteroid-collision](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0735-asteroid-collision/) | Medium |
@@ -212,6 +213,7 @@
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0539-minimum-time-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0539-minimum-time-difference/) | Medium |
 | [0556-next-greater-element-iii](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0556-next-greater-element-iii/) | Medium |
+| [0598-range-addition-ii](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0598-range-addition-ii/) | Easy |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1486-xor-operation-in-an-array/) | Easy |
