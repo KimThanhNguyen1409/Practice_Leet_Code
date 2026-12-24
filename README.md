@@ -81,6 +81,7 @@
 | [0598-range-addition-ii](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0598-range-addition-ii/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0704-binary-search](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0704-binary-search/) | Easy |
+| [0717-1-bit-and-2-bit-characters](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
 | [0735-asteroid-collision](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
