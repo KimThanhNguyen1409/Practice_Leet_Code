@@ -88,6 +88,7 @@
 | [0724-find-pivot-index](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0724-find-pivot-index/) | Easy |
 | [0735-asteroid-collision](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0735-asteroid-collision/) | Medium |
 | [0739-daily-temperatures](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0739-daily-temperatures/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0949-largest-time-for-given-digits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -286,6 +287,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0053-maximum-subarray/) | Medium |
+| [0746-min-cost-climbing-stairs](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1569-number-of-ways-to-reorder-array-to-get-same-bst/) | Hard |
 ## Newton's Method
