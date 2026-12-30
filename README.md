@@ -90,6 +90,7 @@
 | [0739-daily-temperatures](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0739-daily-temperatures/) | Medium |
 | [0746-min-cost-climbing-stairs](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0746-min-cost-climbing-stairs/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [0867-transpose-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
 | [0949-largest-time-for-given-digits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -141,6 +142,7 @@
 | [0566-reshape-the-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0657-robot-return-to-origin](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0657-robot-return-to-origin/) | Easy |
 | [0735-asteroid-collision](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0735-asteroid-collision/) | Medium |
+| [0867-transpose-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0867-transpose-matrix/) | Easy |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -261,6 +263,7 @@
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0200-number-of-islands/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0566-reshape-the-matrix/) | Easy |
+| [0867-transpose-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1926-nearest-exit-from-entrance-in-maze/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
