@@ -92,6 +92,7 @@
 | [0747-largest-number-at-least-twice-of-others](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
 | [0867-transpose-matrix](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0867-transpose-matrix/) | Easy |
 | [0875-koko-eating-bananas](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0875-koko-eating-bananas/) | Medium |
+| [0905-sort-array-by-parity](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0949-largest-time-for-given-digits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0949-largest-time-for-given-digits/) | Medium |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1304-find-n-unique-integers-sum-up-to-zero/) | Easy |
@@ -127,6 +128,7 @@
 | [0539-minimum-time-difference](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0539-minimum-time-difference/) | Medium |
 | [0594-longest-harmonious-subsequence](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0594-longest-harmonious-subsequence/) | Easy |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0747-largest-number-at-least-twice-of-others/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1356-sort-integers-by-the-number-of-1-bits](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1356-sort-integers-by-the-number-of-1-bits/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -209,6 +211,7 @@
 | [0088-merge-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0556-next-greater-element-iii](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0556-next-greater-element-iii/) | Medium |
 | [0876-middle-of-the-linked-list](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0876-middle-of-the-linked-list/) | Easy |
+| [0905-sort-array-by-parity](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1237-find-positive-integer-solution-for-a-given-equation](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1237-find-positive-integer-solution-for-a-given-equation/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KimThanhNguyen-hcmus/PracticeLeetCode/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
